@@ -11,6 +11,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "4",
+    name: "Zaygo",
+    description: "O sistema da agência de viagens",
+    tags: ["IA", "Turismo"],
+    logo: "/logos/zaygo.png",
+    websiteUrl: "https://zaygo.com.br/",
+  },
+  {
     id: "2",
     name: "Zeety",
     description: "Automatize seu atendimento com IA",
